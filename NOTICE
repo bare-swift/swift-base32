@@ -1,0 +1,13 @@
+swift-base32
+Copyright (c) 2026 The bare-swift Project Authors.
+
+This product is licensed under the Apache License, Version 2.0, with LLVM
+exceptions. See LICENSE for details.
+
+This product includes software derived from the following Rust crate:
+
+  data-encoding  — https://crates.io/crates/data-encoding  (MIT)
+
+See that crate for the original source and license. The Swift translation
+is independent; no Rust source is included. The test suite ports the
+base32 cases of the crate's lib/tests/lib.rs.
